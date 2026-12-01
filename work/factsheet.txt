@@ -1,0 +1,136 @@
+--- 01 0043cbf5.png  luma 95.52 dark 0.1292 bright 0.0126 sat 20.47
+    rows 16  person 4/1vis  car 11/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x224 y73 579x242 = 140118px (27.0%) vis 0.986 fill 0.78 border False tam(513,194)
+      person id3   box x528 y208 42x128 = 5376px (1.0%) vis 1.0 fill 0.49 border False tam(549,272)
+--- 02 097fbf54.png  luma 87.67 dark 0.1955 bright 0.0009 sat 18.17
+    rows 41  person 11/1vis  car 29/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x96 y52 659x271 = 178589px (34.5%) vis 0.938 fill 0.76 border False tam(425,187)
+      person id3   box x620 y207 48x145 = 6960px (1.3%) vis 1.0 fill 0.51 border False tam(644,279)
+--- 03 1351ff43.png  luma 97.6 dark 0.098 bright 0.0148 sat 16.77
+    rows 7  person 1/1vis  car 5/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x133 y75 569x240 = 136560px (26.3%) vis 0.987 fill 0.78 border False tam(417,195)
+      person id3   box x394 y210 40x120 = 4800px (0.9%) vis 0.999 fill 0.48 border False tam(414,270)
+--- 04 1ec8b76a.png  luma 71.56 dark 0.2332 bright 0.0005 sat 16.32
+    rows 37  person 12/1vis  car 24/1vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x175 y86 533x230 = 122590px (23.6%) vis 0.926 fill 0.78 border False tam(441,201)
+      person id3   box x264 y200 44x123 = 5412px (1.0%) vis 1 fill 0.47 border False tam(286,261)
+      car    id16  box x774 y227 129x39 = 5031px (1.0%) vis 1.0 fill 0.69 border False tam(838,246)
+--- 05 2b359456.png  luma 88.03 dark 0.1785 bright 0.0008 sat 19.3
+    rows 12  person 8/1vis  car 3/1vis  bus 1/1vis  tiny<20px 1  vis<40% 1  border 0
+      bus    id1   box x20 y25 713x316 = 225308px (43.5%) vis 0.987 fill 0.75 border False tam(376,183)
+      person id3   box x409 y205 46x156 = 7176px (1.4%) vis 0.999 fill 0.53 border False tam(432,283)
+      car    id4   box x444 y295 77x5 = 385px (0.1%) vis 0.012 fill 0.14 border False tam(482,297)
+--- 06 316d1bd3.png  luma 73.08 dark 0.1575 bright 0.0001 sat 14.82
+    rows 12  person 3/1vis  car 8/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x180 y69 628x255 = 160140px (30.9%) vis 0.985 fill 0.80 border False tam(494,196)
+      person id3   box x560 y208 44x138 = 6072px (1.2%) vis 1 fill 0.51 border False tam(582,277)
+--- 07 3c3a5540.png  luma 90.35 dark 0.2354 bright 0.0293 sat 18.24
+    rows 14  person 3/1vis  car 10/2vis  bus 1/1vis  tiny<20px 1  vis<40% 1  border 1
+      bus    id1   box x265 y88 554x228 = 126312px (24.4%) vis 0.986 fill 0.78 border False tam(542,202)
+      car    id12  box x0 y233 207x71 = 14697px (2.8%) vis 0.935 fill 0.69 border True tam(103,268)
+      person id3   box x500 y211 38x119 = 4522px (0.9%) vis 1 fill 0.50 border False tam(519,270)
+      car    id7   box x428 y283 82x18 = 1476px (0.3%) vis 0.183 fill 0.60 border False tam(469,292)
+--- 08 40394169.png  luma 101.71 dark 0.2119 bright 0.1202 sat 19.16
+    rows 21  person 6/1vis  car 14/1vis  bus 1/1vis  tiny<20px 1  vis<40% 1  border 0
+      bus    id1   box x190 y68 606x260 = 157560px (30.4%) vis 0.986 fill 0.77 border False tam(493,198)
+      person id3   box x272 y208 49x138 = 6762px (1.3%) vis 1 fill 0.47 border False tam(296,277)
+      car    id2   box x240 y286 38x9 = 342px (0.1%) vis 0.031 fill 0.54 border False tam(259,290)
+--- 09 4cdef839.png  luma 102.72 dark 0.1186 bright 0.0162 sat 18.87
+    rows 8  person 5/1vis  car 2/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x107 y52 614x275 = 168850px (32.6%) vis 0.988 fill 0.75 border False tam(414,189)
+      person id3   box x506 y209 43x133 = 5719px (1.1%) vis 1 fill 0.49 border False tam(527,275)
+--- 10 506e3c94.png  luma 69.72 dark 0.2481 bright 0.0061 sat 14.94
+    rows 5  person 3/1vis  car 1/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x122 y67 604x255 = 154020px (29.7%) vis 0.98 fill 0.78 border False tam(424,194)
+      person id3   box x318 y210 45x129 = 5805px (1.1%) vis 1.0 fill 0.48 border False tam(340,274)
+--- 11 5b7d2bfe.png  luma 87.48 dark 0.1688 bright 0.0167 sat 17.92
+    rows 3  person 1/1vis  car 1/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x157 y78 544x239 = 130016px (25.1%) vis 0.989 fill 0.77 border False tam(429,197)
+      person id3   box x479 y212 38x115 = 4370px (0.8%) vis 1 fill 0.48 border False tam(498,269)
+--- 12 6274601d.png  luma 102.7 dark 0.1576 bright 0.0226 sat 20.11
+    rows 36  person 14/1vis  car 21/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x46 y32 680x302 = 205360px (39.6%) vis 0.978 fill 0.74 border False tam(386,183)
+      person id3   box x242 y204 52x146 = 7592px (1.5%) vis 1.0 fill 0.49 border False tam(268,277)
+--- 13 659549ba.png  luma 74.26 dark 0.1832 bright 0.0108 sat 15.12
+    rows 28  person 12/1vis  car 15/2vis  bus 1/1vis  tiny<20px 1  vis<40% 2  border 0
+      bus    id1   box x242 y94 533x216 = 115128px (22.2%) vis 0.989 fill 0.81 border False tam(508,202)
+      person id3   box x513 y221 36x113 = 4068px (0.8%) vis 1 fill 0.49 border False tam(531,277)
+      car    id17  box x222 y235 23x29 = 667px (0.1%) vis 0.265 fill 0.61 border False tam(233,249)
+      car    id2   box x256 y284 80x6 = 480px (0.1%) vis 0.028 fill 0.30 border False tam(296,287)
+--- 14 6b3f55f3.png  luma 74.06 dark 0.2315 bright 0.0144 sat 15.06
+    rows 33  person 11/1vis  car 21/1vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 1
+      bus    id1   box x130 y66 615x263 = 161745px (31.2%) vis 0.987 fill 0.78 border False tam(437,197)
+      car    id14  box x779 y227 181x59 = 10679px (2.1%) vis 0.968 fill 0.71 border True tam(869,256)
+      person id3   box x354 y208 48x140 = 6720px (1.3%) vis 1.0 fill 0.47 border False tam(378,278)
+--- 15 72f550e0.png  luma 87.76 dark 0.1753 bright 0.0078 sat 16.94
+    rows 43  person 12/1vis  car 30/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x175 y86 564x230 = 129720px (25.0%) vis 0.981 fill 0.80 border False tam(457,201)
+      person id3   box x650 y211 38x122 = 4636px (0.9%) vis 0.999 fill 0.57 border False tam(669,272)
+--- 16 8a6f0943.png  luma 96.13 dark 0.1945 bright 0.0503 sat 20.68
+    rows 7  person 4/2vis  car 2/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x142 y61 629x271 = 170459px (32.9%) vis 0.978 fill 0.76 border False tam(456,196)
+      person id7   box x759 y187 53x187 = 9911px (1.9%) vis 1 fill 0.63 border False tam(785,280)
+      person id3   box x604 y207 48x145 = 6960px (1.3%) vis 0.999 fill 0.51 border False tam(628,279)
+--- 17 8ebd5b5d.png  luma 88.18 dark 0.1814 bright 0.01 sat 17.06
+    rows 3  person 1/1vis  car 1/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x139 y39 656x298 = 195488px (37.7%) vis 0.984 fill 0.75 border False tam(467,188)
+      person id3   box x278 y206 53x148 = 7844px (1.5%) vis 1.0 fill 0.47 border False tam(304,280)
+--- 18 96ed17c4.png  luma 96.87 dark 0.2238 bright 0.0498 sat 19.66
+    rows 28  person 13/1vis  car 14/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x102 y46 726x292 = 211992px (40.9%) vis 0.986 fill 0.80 border False tam(465,192)
+      person id3   box x530 y205 52x163 = 8476px (1.6%) vis 1.0 fill 0.51 border False tam(556,286)
+--- 19 9aa52ae6.png  luma 72.73 dark 0.1229 bright 0.0008 sat 16.44
+    rows 6  person 1/1vis  car 4/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x215 y80 582x237 = 137934px (26.6%) vis 0.988 fill 0.80 border False tam(506,198)
+      person id3   box x501 y210 27x126 = 3402px (0.7%) vis 1 fill 0.68 border False tam(514,273)
+--- 20 a126bc19.png  luma 90.89 dark 0.1397 bright 0.0051 sat 21.22
+    rows 16  person 6/1vis  car 9/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x150 y63 594x258 = 153252px (29.6%) vis 0.986 fill 0.77 border False tam(447,192)
+      person id3   box x583 y209 41x128 = 5248px (1.0%) vis 1.0 fill 0.51 border False tam(603,273)
+--- 21 a3cc7d29.png  luma 94.57 dark 0.1379 bright 0.0232 sat 18.01
+    rows 5  person 1/1vis  car 3/2vis  bus 1/1vis  tiny<20px 1  vis<40% 1  border 0
+      bus    id1   box x161 y60 687x271 = 186177px (35.9%) vis 0.985 fill 0.81 border False tam(504,195)
+      car    id4   box x49 y234 129x77 = 9933px (1.9%) vis 0.58 fill 0.65 border False tam(113,272)
+      person id3   box x255 y206 54x154 = 8316px (1.6%) vis 1.0 fill 0.49 border False tam(282,283)
+      car    id2   box x307 y294 6x2 = 12px (0.0%) vis 0.001 fill 0.75 border False tam(310,295)
+--- 22 aa16401a.png  luma 70.97 dark 0.3603 bright 0.0392 sat 17.53
+    rows 21  person 6/1vis  car 14/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x230 y74 552x249 = 137448px (26.5%) vis 0.862 fill 0.79 border False tam(506,198)
+      person id3   box x574 y208 44x137 = 6028px (1.2%) vis 1 fill 0.51 border False tam(596,276)
+--- 23 b5167bd2.png  luma 114.0 dark 0.1263 bright 0.059 sat 28.14
+    rows 3  person 1/1vis  car 1/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x159 y51 683x282 = 192606px (37.2%) vis 0.984 fill 0.79 border False tam(500,192)
+      person id3   box x485 y206 49x153 = 7497px (1.4%) vis 1 fill 0.49 border False tam(509,282)
+--- 24 ba18d40f.png  luma 51.2 dark 0.6132 bright 0.0172 sat 12.02
+    rows 3  person 1/1vis  car 1/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x109 y59 628x274 = 172072px (33.2%) vis 0.66 fill 0.52 border False tam(423,196)
+      person id3   box x304 y207 53x150 = 7950px (1.5%) vis 1.0 fill 0.47 border False tam(330,282)
+--- 25 cac46a37.png  luma 39.56 dark 0.586 bright 0.0001 sat 4.87
+    rows 17  person 2/1vis  car 14/2vis  bus 1/1vis  tiny<20px 1  vis<40% 1  border 0
+      bus    id1   box x145 y69 547x248 = 135656px (26.2%) vis 0.987 fill 0.75 border False tam(418,193)
+      person id3   box x538 y211 33x117 = 3861px (0.7%) vis 1.0 fill 0.56 border False tam(554,269)
+      car    id6   box x664 y235 57x36 = 2052px (0.4%) vis 0.457 fill 0.65 border False tam(692,253)
+      car    id2   box x294 y283 3x3 = 9px (0.0%) vis 0.002 fill 0.78 border False tam(295,284)
+--- 26 d5f2d73a.png  luma 97.65 dark 0.1639 bright 0.0106 sat 22.06
+    rows 7  person 4/1vis  car 2/1vis  bus 1/1vis  tiny<20px 1  vis<40% 0  border 0
+      bus    id1   box x211 y52 654x279 = 182466px (35.2%) vis 0.987 fill 0.78 border False tam(538,191)
+      person id3   box x482 y209 48x146 = 7008px (1.4%) vis 1.0 fill 0.48 border False tam(506,282)
+      car    id4   box x113 y230 9x4 = 36px (0.0%) vis 1 fill 0.75 border False tam(117,232)
+--- 27 dc597ecd.png  luma 30.77 dark 0.7436 bright 0.0 sat 5.9
+    rows 14  person 7/1vis  car 6/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x342 y78 492x243 = 119556px (23.1%) vis 0.797 fill 0.78 border False tam(588,199)
+      person id3   box x383 y209 29x131 = 3799px (0.7%) vis 1 fill 0.68 border False tam(397,274)
+--- 28 e04b23dc.png  luma 95.99 dark 0.1933 bright 0.0154 sat 19.54
+    rows 38  person 15/2vis  car 22/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x97 y61 670x274 = 183580px (35.4%) vis 0.98 fill 0.79 border False tam(432,198)
+      person id3   box x665 y206 53x152 = 8056px (1.6%) vis 1.0 fill 0.50 border False tam(691,282)
+      person id29  box x904 y207 40x92 = 3680px (0.7%) vis 0.999 fill 0.56 border False tam(924,253)
+--- 29 e2d4c819.png  luma 85.97 dark 0.1659 bright 0.0213 sat 14.54
+    rows 12  person 3/1vis  car 8/0vis  bus 1/1vis  tiny<20px 0  vis<40% 0  border 0
+      bus    id1   box x227 y75 598x245 = 146510px (28.3%) vis 0.982 fill 0.79 border False tam(526,197)
+      person id3   box x404 y209 40x131 = 5240px (1.0%) vis 1.0 fill 0.52 border False tam(424,274)
+--- 30 f49a4e3a.png  luma 85.77 dark 0.1447 bright 0.0307 sat 16.33
+    rows 37  person 10/1vis  car 26/1vis  bus 1/1vis  tiny<20px 1  vis<40% 1  border 0
+      bus    id1   box x275 y89 539x226 = 121814px (23.5%) vis 0.985 fill 0.77 border False tam(544,202)
+      person id3   box x599 y211 38x117 = 4446px (0.9%) vis 1 fill 0.51 border False tam(618,269)
+      car    id2   box x295 y278 81x11 = 891px (0.2%) vis 0.094 fill 0.48 border False tam(335,283)

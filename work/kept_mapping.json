@@ -1,0 +1,252 @@
+[
+ {
+  "file": "g1_01.png",
+  "source_candidate": "g1_p1_s1729.png",
+  "group": "g1",
+  "prompt_variant": 1,
+  "seed": 1729,
+  "prompt": "dashcam photo from inside a car, residential street in Vietnam, a city bus parked at the kerb, a child stepping out from behind the parked bus into the road, overcast daylight, documentary road safety footage, natural proportions",
+  "sha256": "8adfbbbc5d42ac2b2adc91e1d65a823f30c2628a8a206d3a8c4231510fa80596",
+  "auto_boxes": 2
+ },
+ {
+  "file": "g1_02.png",
+  "source_candidate": "g1_p1_s1733.png",
+  "group": "g1",
+  "prompt_variant": 1,
+  "seed": 1733,
+  "prompt": "dashcam photo from inside a car, residential street in Vietnam, a city bus parked at the kerb, a child stepping out from behind the parked bus into the road, overcast daylight, documentary road safety footage, natural proportions",
+  "sha256": "e37b49440b9324977b361c4b99f2679885af8355018d1262b337eb7a564312b8",
+  "auto_boxes": 2
+ },
+ {
+  "file": "g1_03.png",
+  "source_candidate": "g1_p1_s1747.png",
+  "group": "g1",
+  "prompt_variant": 1,
+  "seed": 1747,
+  "prompt": "dashcam photo from inside a car, residential street in Vietnam, a city bus parked at the kerb, a child stepping out from behind the parked bus into the road, overcast daylight, documentary road safety footage, natural proportions",
+  "sha256": "4cb02f50b52aeb5d4725ea9f96cb6d76c7512b85bbd90e484fa25b2f01182759",
+  "auto_boxes": 3
+ },
+ {
+  "file": "g1_04.png",
+  "source_candidate": "g1_p2_s1729.png",
+  "group": "g1",
+  "prompt_variant": 2,
+  "seed": 1729,
+  "prompt": "dashcam view through a windscreen, narrow Vietnamese residential street, stationary bus at the roadside, a small child walking out from behind the rear of the bus, parked cars along the kerb, afternoon light",
+  "sha256": "9b55d6ca6756ecf1ac97e298306f185d867ee85695e6c4411e3b892f74387b4c",
+  "auto_boxes": 2
+ },
+ {
+  "file": "g1_05.png",
+  "source_candidate": "g1_p2_s1741.png",
+  "group": "g1",
+  "prompt_variant": 2,
+  "seed": 1741,
+  "prompt": "dashcam view through a windscreen, narrow Vietnamese residential street, stationary bus at the roadside, a small child walking out from behind the rear of the bus, parked cars along the kerb, afternoon light",
+  "sha256": "00a8d8c9517992fd6d64d546cd4bf3c84d395241fa1bc442c7b6d41ff1300354",
+  "auto_boxes": 2
+ },
+ {
+  "file": "g2_01.png",
+  "source_candidate": "g2_p1_s1747.png",
+  "group": "g2",
+  "prompt_variant": 1,
+  "seed": 1747,
+  "prompt": "dashcam photo at night, Hanoi city street, heavy rain, wet asphalt with bright reflections, a pedestrian crossing the road ahead, oncoming car headlights, street lamps, documentary footage",
+  "sha256": "1d64807ba92cfe16c99469adf4a2d0fbf588beddde8a9f55358652e2723016c0",
+  "auto_boxes": null
+ },
+ {
+  "file": "g2_02.png",
+  "source_candidate": "g2_p2_s1729.png",
+  "group": "g2",
+  "prompt_variant": 2,
+  "seed": 1729,
+  "prompt": "dashcam view at night in the rain, Vietnamese city street, person with an umbrella crossing in front of the car, a bus and cars stopped ahead, puddles reflecting red tail lights",
+  "sha256": "9b9a2483282d1f009f5610cfef42f6ce6c1637a08f66aa05c2bc5f9daa348d86",
+  "auto_boxes": null
+ },
+ {
+  "file": "g2_03.png",
+  "source_candidate": "g2_p2_s1733.png",
+  "group": "g2",
+  "prompt_variant": 2,
+  "seed": 1733,
+  "prompt": "dashcam view at night in the rain, Vietnamese city street, person with an umbrella crossing in front of the car, a bus and cars stopped ahead, puddles reflecting red tail lights",
+  "sha256": "1a3ffbb6f3312b820043d55b45cffed34c61b2e384d6e7d39b9af87349d9efac",
+  "auto_boxes": 6
+ },
+ {
+  "file": "g2_04.png",
+  "source_candidate": "g2_p2_s1741.png",
+  "group": "g2",
+  "prompt_variant": 2,
+  "seed": 1741,
+  "prompt": "dashcam view at night in the rain, Vietnamese city street, person with an umbrella crossing in front of the car, a bus and cars stopped ahead, puddles reflecting red tail lights",
+  "sha256": "a663619094f8ea9658b8c84c816a002e81df7b646292c03b0cf0efcbc934cd8f",
+  "auto_boxes": 4
+ },
+ {
+  "file": "g2_05.png",
+  "source_candidate": "g2_p2_s1753.png",
+  "group": "g2",
+  "prompt_variant": 2,
+  "seed": 1753,
+  "prompt": "dashcam view at night in the rain, Vietnamese city street, person with an umbrella crossing in front of the car, a bus and cars stopped ahead, puddles reflecting red tail lights",
+  "sha256": "4e8b0263c78b34b7ef362143b4f9bf8cdf1b356a6e8af1093690ee0017104a87",
+  "auto_boxes": 11
+ },
+ {
+  "file": "g3_01.png",
+  "source_candidate": "g3_p1_s1729.png",
+  "group": "g3",
+  "prompt_variant": 1,
+  "seed": 1729,
+  "prompt": "dashcam photo, narrow Vietnamese alley in daylight, cars parked tightly along both walls, several people walking in the alley ahead, shop fronts, documentary footage",
+  "sha256": "303d56807709df231c4ae76c41a42f2d90a3e1336b1eddae266bad329d77c833",
+  "auto_boxes": 3
+ },
+ {
+  "file": "g3_02.png",
+  "source_candidate": "g3_p1_s1733.png",
+  "group": "g3",
+  "prompt_variant": 1,
+  "seed": 1733,
+  "prompt": "dashcam photo, narrow Vietnamese alley in daylight, cars parked tightly along both walls, several people walking in the alley ahead, shop fronts, documentary footage",
+  "sha256": "f3c96e8dcea537b4eabba2175878beaa295569186e9e1b2b7f70c027fc61e360",
+  "auto_boxes": 2
+ },
+ {
+  "file": "g3_03.png",
+  "source_candidate": "g3_p1_s1741.png",
+  "group": "g3",
+  "prompt_variant": 1,
+  "seed": 1741,
+  "prompt": "dashcam photo, narrow Vietnamese alley in daylight, cars parked tightly along both walls, several people walking in the alley ahead, shop fronts, documentary footage",
+  "sha256": "f0ee7c3606bc9e7926483ef38ecfd10d18029dcfceca0711f4e0660445f29769",
+  "auto_boxes": 2
+ },
+ {
+  "file": "g3_04.png",
+  "source_candidate": "g3_p2_s1729.png",
+  "group": "g3",
+  "prompt_variant": 2,
+  "seed": 1729,
+  "prompt": "dashcam view driving slowly through a narrow residential alley in Vietnam, midday sun, parked cars on the left, pedestrians walking towards the camera, washing lines overhead",
+  "sha256": "4cb6abc8bb360368948bf1d25e188e243058fa9051eb31e1ac124c72c0609d70",
+  "auto_boxes": 6
+ },
+ {
+  "file": "g3_05.png",
+  "source_candidate": "g3_p2_s1753.png",
+  "group": "g3",
+  "prompt_variant": 2,
+  "seed": 1753,
+  "prompt": "dashcam view driving slowly through a narrow residential alley in Vietnam, midday sun, parked cars on the left, pedestrians walking towards the camera, washing lines overhead",
+  "sha256": "76608f4509cd647ec1bb4e9cafff9a7c919578df432dc9ad338366e1be14e01a",
+  "auto_boxes": 3
+ },
+ {
+  "file": "g4_01.png",
+  "source_candidate": "g4_p1_s1729.png",
+  "group": "g4",
+  "prompt_variant": 1,
+  "seed": 1729,
+  "prompt": "dashcam photo, Vietnamese road in dense morning fog, a bus and two cars ahead with rear lights on, a person standing on the roadside verge, low visibility, documentary footage",
+  "sha256": "c0763a093d2af3f5f602931d041ba0b2611a54d9d5ab90539ba0a701461fc9a9",
+  "auto_boxes": 1
+ },
+ {
+  "file": "g4_02.png",
+  "source_candidate": "g4_p2_s1729.png",
+  "group": "g4",
+  "prompt_variant": 2,
+  "seed": 1729,
+  "prompt": "dashcam view driving into low sun glare on a Vietnamese road, strong backlight, silhouette of a bus and cars ahead, a pedestrian walking along the hard shoulder",
+  "sha256": "606907eea983e55d213b47cd3e21a9119fc6ac7d6d8470305b68715a17752f7a",
+  "auto_boxes": 1
+ },
+ {
+  "file": "g4_03.png",
+  "source_candidate": "g4_p2_s1733.png",
+  "group": "g4",
+  "prompt_variant": 2,
+  "seed": 1733,
+  "prompt": "dashcam view driving into low sun glare on a Vietnamese road, strong backlight, silhouette of a bus and cars ahead, a pedestrian walking along the hard shoulder",
+  "sha256": "1db1867635a23c6886ead61eb5565d407dbaaff7472d6250e9019dc837fb022d",
+  "auto_boxes": 1
+ },
+ {
+  "file": "g4_04.png",
+  "source_candidate": "g4_p2_s1741.png",
+  "group": "g4",
+  "prompt_variant": 2,
+  "seed": 1741,
+  "prompt": "dashcam view driving into low sun glare on a Vietnamese road, strong backlight, silhouette of a bus and cars ahead, a pedestrian walking along the hard shoulder",
+  "sha256": "d129e1be8638aeba291224170cdb01c8cec44f91cd51ea4b97b74f6b0e0470cd",
+  "auto_boxes": 1
+ },
+ {
+  "file": "g4_05.png",
+  "source_candidate": "g4_p2_s1747.png",
+  "group": "g4",
+  "prompt_variant": 2,
+  "seed": 1747,
+  "prompt": "dashcam view driving into low sun glare on a Vietnamese road, strong backlight, silhouette of a bus and cars ahead, a pedestrian walking along the hard shoulder",
+  "sha256": "3eec44b9d57bdea88450ae05d80aee01f5dd326d1d015d036c339a4b0c68c938",
+  "auto_boxes": 1
+ },
+ {
+  "file": "g5_01.png",
+  "source_candidate": "g5_p1_s1741.png",
+  "group": "g5",
+  "prompt_variant": 1,
+  "seed": 1741,
+  "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses and cars queueing ahead, many pedestrians crossing between the vehicles, late afternoon light, documentary footage",
+  "sha256": "941bcbe23a3ff0de4612c99b3a7077c18649dec1dd138edfe97a0d23f8576c56",
+  "auto_boxes": 14
+ },
+ {
+  "file": "g5_02.png",
+  "source_candidate": "g5_p1_s1747.png",
+  "group": "g5",
+  "prompt_variant": 1,
+  "seed": 1747,
+  "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses and cars queueing ahead, many pedestrians crossing between the vehicles, late afternoon light, documentary footage",
+  "sha256": "5fe870dbcc86610da653496fc13fd7dc022ef134b7938c639463e60c1dc2a211",
+  "auto_boxes": 11
+ },
+ {
+  "file": "g5_03.png",
+  "source_candidate": "g5_p1_s1733.png",
+  "group": "g5",
+  "prompt_variant": 1,
+  "seed": 1733,
+  "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, buses and cars queueing ahead, many pedestrians crossing between the vehicles, late afternoon light, documentary footage",
+  "sha256": "cd25a58a24bf0c34739225b9f802609335700c24cbdd93693dd64350d3f02081",
+  "auto_boxes": null
+ },
+ {
+  "file": "g5_04.png",
+  "source_candidate": "g5_p2_s1729.png",
+  "group": "g5",
+  "prompt_variant": 2,
+  "seed": 1729,
+  "prompt": "dashcam view in heavy evening traffic in Ho Chi Minh City, a city bus directly ahead, cars on both sides, people walking across the road in front, street lamps turning on",
+  "sha256": "4c828767c687eda34a4e63b843187009b2e9bdd3c91a3312952f52d2a80f5399",
+  "auto_boxes": 8
+ },
+ {
+  "file": "g5_05.png",
+  "source_candidate": "g5_p2_s1733.png",
+  "group": "g5",
+  "prompt_variant": 2,
+  "seed": 1733,
+  "prompt": "dashcam view in heavy evening traffic in Ho Chi Minh City, a city bus directly ahead, cars on both sides, people walking across the road in front, street lamps turning on",
+  "sha256": "d4f555591c549461bfdf2b3b9042b6c670ff072252024263bbc340223212c803",
+  "auto_boxes": 10
+ }
+]

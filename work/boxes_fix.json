@@ -1,0 +1,11 @@
+{
+  "g4_03.png": {
+    "set": {"0": {"bounds": [325, 122, 432, 253], "occluded": "0", "note": "xe buyt phia truoc"}},
+    "add": [{"label": "bus", "bounds": [259, 125, 334, 229], "occluded": "1",
+             "truncated": "false", "note": "xe buyt phia sau, bi xe truoc che mot phan"}]
+  },
+  "g3_03.png": {
+    "set": {"1": {"bounds": [277, 172, 300, 203], "note": "thu nho ve dung nguoi lai, bo phan xe may"}},
+    "drop": [0]
+  }
+}

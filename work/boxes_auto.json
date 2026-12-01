@@ -1,0 +1,1760 @@
+{
+ "g1_01.png": [
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    128,
+    130,
+    461,
+    277
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.711,
+   "score": 0.993
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    620,
+    164,
+    639,
+    186
+   ],
+   "occluded": "0",
+   "truncated": "true",
+   "fill": 0.88,
+   "score": 0.71
+  }
+ ],
+ "g1_02.png": [
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    233,
+    96,
+    538,
+    269
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.806,
+   "score": 0.984
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    92,
+    146,
+    136,
+    191
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.736,
+   "score": 0.991
+  }
+ ],
+ "g1_03.png": [
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    0,
+    19,
+    162,
+    192
+   ],
+   "occluded": "0",
+   "truncated": "true",
+   "fill": 0.807,
+   "score": 0.999
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    132,
+    152,
+    291,
+    267
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.76,
+   "score": 1.0
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    230,
+    130,
+    271,
+    150
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.591,
+   "score": 0.968
+  }
+ ],
+ "g1_04.png": [
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    226,
+    117,
+    460,
+    285
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.713,
+   "score": 0.998
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    178,
+    205,
+    209,
+    227
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.81,
+   "score": 0.987
+  }
+ ],
+ "g1_05.png": [
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    55,
+    69,
+    252,
+    187
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.79,
+   "score": 0.998
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    426,
+    110,
+    453,
+    150
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.544,
+   "score": 0.895
+  }
+ ],
+ "g2_01.png": [
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    0,
+    121,
+    190,
+    197
+   ],
+   "occluded": "0",
+   "truncated": "true",
+   "fill": 0.823,
+   "score": 0.997
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    569,
+    161,
+    630,
+    197
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.765,
+   "score": 0.994
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    524,
+    165,
+    573,
+    194
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.568,
+   "score": 0.914
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    204,
+    173,
+    244,
+    194
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.755,
+   "score": 0.989
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    291,
+    170,
+    320,
+    190
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.598,
+   "score": 0.876
+  }
+ ],
+ "g2_02.png": [
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    289,
+    159,
+    325,
+    180
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.676,
+   "score": 0.915
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    259,
+    156,
+    288,
+    179
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.643,
+   "score": 0.963
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    256,
+    146,
+    285,
+    166
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.389,
+   "score": 0.565
+  }
+ ],
+ "g2_03.png": [
+  {
+   "label": "car",
+   "src_label": "truck",
+   "bounds": [
+    547,
+    78,
+    639,
+    152
+   ],
+   "occluded": "0",
+   "truncated": "true",
+   "fill": 0.819,
+   "score": 0.651
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    334,
+    88,
+    371,
+    190
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.586,
+   "score": 0.999
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    155,
+    110,
+    214,
+    162
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.809,
+   "score": 0.98
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    301,
+    88,
+    343,
+    130
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.644,
+   "score": 0.936
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    152,
+    94,
+    214,
+    116
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.725,
+   "score": 0.949
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    109,
+    82,
+    128,
+    112
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.692,
+   "score": 0.531
+  }
+ ],
+ "g2_04.png": [
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    352,
+    0,
+    639,
+    163
+   ],
+   "occluded": "0",
+   "truncated": "true",
+   "fill": 0.702,
+   "score": 0.997
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    352,
+    72,
+    455,
+    228
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.498,
+   "score": 1.0
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    84,
+    98,
+    135,
+    126
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.704,
+   "score": 0.991
+  },
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    142,
+    86,
+    182,
+    117
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.53,
+   "score": 0.886
+  }
+ ],
+ "g2_05.png": [
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    28,
+    113,
+    88,
+    246
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.344,
+   "score": 0.999
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    0,
+    121,
+    31,
+    235
+   ],
+   "occluded": "0",
+   "truncated": "true",
+   "fill": 0.763,
+   "score": 0.998
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    357,
+    150,
+    421,
+    198
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.806,
+   "score": 0.999
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    315,
+    153,
+    359,
+    199
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.803,
+   "score": 0.998
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    138,
+    154,
+    168,
+    213
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.711,
+   "score": 0.981
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    583,
+    146,
+    627,
+    181
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.385,
+   "score": 0.783
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    534,
+    158,
+    583,
+    189
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.486,
+   "score": 0.878
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    593,
+    153,
+    639,
+    186
+   ],
+   "occluded": "0",
+   "truncated": "true",
+   "fill": 0.817,
+   "score": 0.976
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    161,
+    179,
+    193,
+    208
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.732,
+   "score": 0.688
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    233,
+    164,
+    257,
+    189
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.711,
+   "score": 0.956
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    281,
+    163,
+    300,
+    183
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.695,
+   "score": 0.934
+  }
+ ],
+ "g3_01.png": [
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    221,
+    226,
+    240,
+    259
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.707,
+   "score": 0.943
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    107,
+    236,
+    131,
+    260
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.669,
+   "score": 0.901
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    89,
+    236,
+    108,
+    258
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.728,
+   "score": 0.809
+  }
+ ],
+ "g3_02.png": [
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    132,
+    251,
+    176,
+    286
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.723,
+   "score": 0.998
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    105,
+    257,
+    135,
+    278
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.711,
+   "score": 0.978
+  }
+ ],
+ "g3_03.png": [
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    322,
+    178,
+    358,
+    225
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.338,
+   "score": 0.989
+  },
+  {
+   "label": "person",
+   "src_label": "rider",
+   "bounds": [
+    275,
+    173,
+    301,
+    214
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.584,
+   "score": 0.991
+  }
+ ],
+ "g3_04.png": [
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    0,
+    240,
+    86,
+    347
+   ],
+   "occluded": "0",
+   "truncated": "true",
+   "fill": 0.75,
+   "score": 1.0
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    63,
+    244,
+    117,
+    297
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.631,
+   "score": 1.0
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    90,
+    228,
+    145,
+    277
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.614,
+   "score": 0.999
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    203,
+    228,
+    238,
+    258
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.805,
+   "score": 0.999
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    159,
+    221,
+    188,
+    246
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.717,
+   "score": 0.922
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    144,
+    232,
+    164,
+    253
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.734,
+   "score": 0.946
+  }
+ ],
+ "g3_05.png": [
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    366,
+    109,
+    639,
+    357
+   ],
+   "occluded": "0",
+   "truncated": "true",
+   "fill": 0.766,
+   "score": 1.0
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    321,
+    152,
+    360,
+    197
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.858,
+   "score": 0.989
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    298,
+    149,
+    323,
+    200
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.743,
+   "score": 0.985
+  }
+ ],
+ "g4_01.png": [
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    177,
+    215,
+    211,
+    246
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.833,
+   "score": 0.955
+  }
+ ],
+ "g4_02.png": [
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    277,
+    45,
+    307,
+    73
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.841,
+   "score": 0.921
+  }
+ ],
+ "g4_03.png": [
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    259,
+    122,
+    432,
+    253
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.841,
+   "score": 0.99
+  }
+ ],
+ "g4_04.png": [
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    426,
+    14,
+    565,
+    165
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.83,
+   "score": 0.999
+  }
+ ],
+ "g4_05.png": [
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    114,
+    217,
+    154,
+    254
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.814,
+   "score": 0.986
+  }
+ ],
+ "g5_01.png": [
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    505,
+    155,
+    577,
+    190
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.758,
+   "score": 0.918
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    390,
+    143,
+    429,
+    192
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.782,
+   "score": 0.93
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    604,
+    157,
+    639,
+    186
+   ],
+   "occluded": "0",
+   "truncated": "true",
+   "fill": 0.651,
+   "score": 0.83
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    437,
+    138,
+    481,
+    161
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.713,
+   "score": 0.743
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    200,
+    107,
+    240,
+    127
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.407,
+   "score": 0.689
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    151,
+    155,
+    174,
+    186
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.706,
+   "score": 0.627
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    144,
+    130,
+    180,
+    149
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.75,
+   "score": 0.967
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    491,
+    146,
+    520,
+    166
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.605,
+   "score": 0.637
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    165,
+    149,
+    189,
+    171
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.689,
+   "score": 0.851
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    212,
+    117,
+    236,
+    137
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.358,
+   "score": 0.723
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    476,
+    142,
+    497,
+    163
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.411,
+   "score": 0.529
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    256,
+    120,
+    279,
+    139
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.631,
+   "score": 0.58
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    488,
+    165,
+    508,
+    185
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.701,
+   "score": 0.857
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    197,
+    136,
+    216,
+    156
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.705,
+   "score": 0.991
+  }
+ ],
+ "g5_02.png": [
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    90,
+    204,
+    273,
+    349
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.337,
+   "score": 1.0
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    0,
+    219,
+    65,
+    357
+   ],
+   "occluded": "1",
+   "truncated": "true",
+   "fill": 0.52,
+   "score": 0.978
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    384,
+    189,
+    456,
+    311
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.609,
+   "score": 0.971
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    59,
+    190,
+    145,
+    259
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.608,
+   "score": 0.916
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    23,
+    168,
+    119,
+    213
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.138,
+   "score": 0.724
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    280,
+    172,
+    321,
+    205
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.786,
+   "score": 0.952
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    338,
+    178,
+    371,
+    210
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.865,
+   "score": 0.987
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    374,
+    159,
+    413,
+    186
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.254,
+   "score": 0.989
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    216,
+    176,
+    246,
+    206
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.798,
+   "score": 0.978
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    8,
+    202,
+    33,
+    229
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.617,
+   "score": 0.554
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    189,
+    165,
+    215,
+    187
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.668,
+   "score": 0.926
+  }
+ ],
+ "g5_03.png": [
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    461,
+    229,
+    598,
+    375
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.193,
+   "score": 0.999
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    19,
+    228,
+    148,
+    342
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.38,
+   "score": 0.952
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    308,
+    258,
+    373,
+    324
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.171,
+   "score": 0.994
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    403,
+    237,
+    464,
+    267
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.472,
+   "score": 0.985
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    426,
+    249,
+    488,
+    272
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.599,
+   "score": 0.988
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    148,
+    248,
+    186,
+    283
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.716,
+   "score": 0.78
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    153,
+    237,
+    191,
+    270
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.321,
+   "score": 0.697
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    305,
+    292,
+    327,
+    348
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.404,
+   "score": 0.916
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    186,
+    239,
+    221,
+    273
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.717,
+   "score": 0.656
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    346,
+    225,
+    386,
+    253
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.474,
+   "score": 0.986
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    394,
+    207,
+    432,
+    236
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.664,
+   "score": 0.84
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    391,
+    237,
+    431,
+    263
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.356,
+   "score": 0.954
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    484,
+    233,
+    510,
+    269
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.673,
+   "score": 0.931
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    359,
+    207,
+    399,
+    226
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.58,
+   "score": 0.908
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    271,
+    238,
+    290,
+    278
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.524,
+   "score": 0.999
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    186,
+    204,
+    223,
+    223
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.504,
+   "score": 0.729
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    292,
+    215,
+    317,
+    234
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.565,
+   "score": 0.944
+  },
+  {
+   "label": "person",
+   "src_label": "person",
+   "bounds": [
+    150,
+    226,
+    171,
+    245
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.611,
+   "score": 0.951
+  }
+ ],
+ "g5_04.png": [
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    200,
+    211,
+    248,
+    258
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.721,
+   "score": 0.998
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    375,
+    208,
+    424,
+    250
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.798,
+   "score": 1.0
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    544,
+    215,
+    615,
+    242
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.723,
+   "score": 0.902
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    251,
+    208,
+    309,
+    236
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.38,
+   "score": 0.995
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    212,
+    209,
+    259,
+    243
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.323,
+   "score": 0.987
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    461,
+    216,
+    518,
+    236
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.727,
+   "score": 0.997
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    251,
+    211,
+    283,
+    240
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.6,
+   "score": 0.999
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    289,
+    207,
+    315,
+    229
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.362,
+   "score": 0.901
+  }
+ ],
+ "g5_05.png": [
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    429,
+    231,
+    634,
+    362
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.786,
+   "score": 0.998
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    36,
+    249,
+    149,
+    338
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.675,
+   "score": 0.999
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    294,
+    268,
+    371,
+    319
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.646,
+   "score": 1.0
+  },
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    0,
+    233,
+    58,
+    298
+   ],
+   "occluded": "0",
+   "truncated": "true",
+   "fill": 0.796,
+   "score": 0.812
+  },
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    419,
+    236,
+    460,
+    296
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.692,
+   "score": 0.652
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    57,
+    249,
+    142,
+    274
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.485,
+   "score": 0.961
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    259,
+    263,
+    308,
+    299
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.715,
+   "score": 0.94
+  },
+  {
+   "label": "bus",
+   "src_label": "bus",
+   "bounds": [
+    149,
+    247,
+    186,
+    275
+   ],
+   "occluded": "1",
+   "truncated": "false",
+   "fill": 0.505,
+   "score": 0.891
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    425,
+    294,
+    457,
+    317
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.841,
+   "score": 0.837
+  },
+  {
+   "label": "car",
+   "src_label": "car",
+   "bounds": [
+    142,
+    261,
+    173,
+    280
+   ],
+   "occluded": "0",
+   "truncated": "false",
+   "fill": 0.675,
+   "score": 0.975
+  }
+ ]
+}

@@ -16,3 +16,8 @@ __pycache__/
 *.safetensors
 *.onnx
 *.gguf
+
+# Thu muc lam viec: khong day anh xem thu va anh ung vien len repo
+/work/view/
+/work/genai_raw/*.png
+/work/gen_ai.log
